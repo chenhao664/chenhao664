@@ -1,16 +1,15 @@
-## Hi there 👋
+# 你好，我是陈鑫鹏 👋
+## 我是谁
+- 学校：西安电子科技大学
+- 专业：软件工程
+- 年级：2024级
 
-<!--
-**chenhao664/chenhao664** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 正在学习什么
+- 开源软件与开源社区
+- GitHub 基本使用
+- 计算机专业基础知识
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 本课程目标
+- 了解开源项目
+- 学习阅读项目文档
+- 建立参与开源社区的意识
